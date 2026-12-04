@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+plotly
+Flask
+flask-cors
+scikit-learn
+google-generativeai
+google-api-core
